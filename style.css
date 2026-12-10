@@ -1,0 +1,84 @@
+body {
+    background-color: rgb(4, 4, 23);
+    color: white;
+    font-family: "Poppins", Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    background-color: rgb(5, 5, 33);
+    padding: 50px 40px;
+    max-width: 400px;
+    width: 90%;
+    min-height: 500px;
+    margin: 60px auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 2px rgb(22, 22, 84);
+}
+
+.card:hover {
+    box-shadow: 0px 0px 20px 5px rgb(22, 22, 84);
+}
+
+#course {
+    font-size: 18px;
+    margin: 10px 0 4px;
+}
+
+#university {
+    font-size: 16px;
+    margin: 4px 0 10px;
+}
+
+img {
+    border-radius: 50%;
+}
+
+img:hover {
+    transform: scale(1.3);
+}
+
+button {
+    padding: 5px 10px;
+    border: none;
+    color: bisque;
+    text-align: center;
+    background-color: rgb(22, 22, 84);
+    border-radius: 5px;
+    width: 200px;
+    height: 40px;
+    font-size: 16px;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+button a {
+    text-decoration: none;
+    color: azure;
+}
+
+hr {
+    border-color: blanchedalmond;
+}
+
+#card-content-contact {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+#card-content-contact h3 {
+    grid-column: 1 / -1;
+}
+
+#card-content-contact button {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px 20px;
+}
+
+#card-content-contact button:hover {
+    background-color: rgb(22, 22, 84);
+    transform: scale(1.1);
+}
