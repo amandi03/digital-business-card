@@ -1,6 +1,6 @@
 body {
     background-color: rgb(4, 4, 23);
-    color: white;
+    color: bisque;
     font-family: "Poppins", Arial, sans-serif;
     text-align: center;
     margin: 0;
@@ -58,9 +58,6 @@ button a {
     color: azure;
 }
 
-hr {
-    border-color: blanchedalmond;
-}
 
 #card-content-contact {
     display: grid;
@@ -81,4 +78,9 @@ hr {
 #card-content-contact button:hover {
     background-color: rgb(22, 22, 84);
     transform: scale(1.1);
+}
+
+#card-content-contact h3 {
+    font-size: 18px;
+    margin: 10px 0;
 }
